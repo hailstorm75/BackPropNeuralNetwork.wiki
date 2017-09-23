@@ -1,0 +1,2 @@
+# Introduction
+Project **Core** contains the x64 Neural Network logic. The project consists of three classes: NeuralNetwork, Layer and NeuralNetworkWrapper. The Core is tested by the **CoreUnitTest** project.
