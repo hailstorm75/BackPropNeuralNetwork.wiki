@@ -4,12 +4,12 @@ Project **Core** contains the x64 Neural Network logic. The project consists of 
 # Core
 ## NeuralNetwork
 ### Description
-This is the most important class. It is responsible for managing [layers](##layer). 
+This is the most important class. It is responsible for managing [layers](#layer). 
 ### Fields
 #### int* layer
 A one-dimensional array of integeres which define the size of each layer. 
 #### int layersLength
-The size of the [layer](####int-layer) array decrimented by one to exclude the input layer. This variable is used to define the size of 
+The size of the [layer](#int-layer) array decrimented by one to exclude the input layer. This variable is used to define the size of 
 #### std::vector&lt;Layer&gt; layers
 #### HANDLE outHandle
 ### Methods
