@@ -44,7 +44,7 @@ Back-propagates data through the Neural Network by calling the BackPropOutput me
 | double* | expected | Expected dataset |
 
 #### GetLayer
-Returns [int* layer](####int-layer). Required for unit testing.
+Returns [int* layer](#int-layer). Required for unit testing.
 
 ## Layer
 ### Decription
